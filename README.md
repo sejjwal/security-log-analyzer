@@ -100,6 +100,20 @@ Three automated unit tests currently validate:
 - High-severity alert detection
 - Suppression of alerts below the configured threshold
 
+## 📸 Project Screenshots
+
+### Security Operations Dashboard
+![SOC Dashboard](screenshots/soc-dashboard.png)
+
+### Critical Security Alert
+![Critical Alert](screenshots/Critical-alert.png)
+
+### Security Reports
+![Security Reports](screenshots/security-reports.png)
+
+### Automated Test Results
+![Test Results](screenshots/test-result.png)
+
 ## ⚠️ Disclaimer
 
 This is an educational cybersecurity project using sample authentication logs. It is not a production SIEM solution.
